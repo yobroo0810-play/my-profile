@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Insights — Kalyx Security</title>
+<script>
+(function(){try{var s=localStorage.getItem('kx-theme')||'dark';document.documentElement.setAttribute('data-theme',s);}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<div class="scroll-bar" id="scrollBar"></div>
+
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="index.html" class="brand">KALYX<span class="dot">.</span></a>
+        <ul class="nav-links">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="insights.html" class="active">Insights</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <span class="clock mono" id="navClock">— : — WIB</span>
+            <button class="cmdk-hint" id="cmdkTrigger" aria-label="Cari">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+                <span>Cari</span>
+                <kbd>⌘K</kbd>
+            </button>
+            <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema">
+                <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<main class="container">
+
+<header class="page-head">
+    <span class="mono reveal">[ Insights · 06 tulisan ]</span>
+    <h1 class="page-title reveal">
+        Catatan dari<br>
+        <span class="serif accent">lapangan</span>.
+    </h1>
+    <p class="page-lead reveal">
+        Tulisan teknis dari apa yang kami temukan saat audit, respons insiden,
+        dan riset. Tidak ada hype, tidak ada buzzword.
+    </p>
+</header>
+
+<div class="search-row reveal">
+    <input type="search" id="searchInput" placeholder="Cari tulisan…" aria-label="Cari tulisan">
+</div>
+
+<ul class="article-list" id="articleList">
+
+    <li class="art reveal" data-search="postgresql konfigurasi database audit kesalahan pg_hba trust">
+        <a href="#">
+            <div class="art-meta">
+                <time>15 Feb 2025</time>
+                <span>Database</span>
+                <span>8 menit</span>
+            </div>
+            <h2>Kesalahan konfigurasi PostgreSQL yang paling sering kami temukan</h2>
+            <p>Dari pg_hba.conf yang terlalu longgar sampai trust auth di server produksi — ini pola berulang dari 40+ audit terakhir.</p>
+        </a>
+    </li>
+
+    <li class="art reveal" data-search="enkripsi kebocoran data 2024 analisis backup kunci">
+        <a href="#">
+            <div class="art-meta">
+                <time>02 Feb 2025</time>
+                <span>Analisis</span>
+                <span>6 menit</span>
+            </div>
+            <h2>Kenapa enkripsi saja tidak cukup: studi kasus kebocoran data 2024</h2>
+            <p>Data terenkripsi di disk, tetapi kunci enkripsi ikut tersimpan di backup yang sama. Ini analisis kasus nyata.</p>
+        </a>
+    </li>
+
+    <li class="art reveal" data-search="audit akses database compliance siapa untuk apa">
+        <a href="#">
+            <div class="art-meta">
+                <time>18 Jan 2025</time>
+                <span>Compliance</span>
+                <span>5 menit</span>
+            </div>
+            <h2>Audit akses database: dari siapa, untuk apa, sampai kapan</h2>
+            <p>Access matrix yang baik bukan hanya "user A boleh baca tabel X" — tapi juga kapan izinnya berakhir.</p>
+        </a>
+    </li>
+
+    <li class="art reveal" data-search="incident response ransomware recovery forensik">
+        <a href="#">
+            <div class="art-meta">
+                <time>08 Jan 2025</time>
+                <span>Incident</span>
+                <span>10 menit</span>
+            </div>
+            <h2>Enam jam pertama saat ransomware menyerang database produksi</h2>
+            <p>Kronologi penanganan sebuah insiden nyata. Apa yang berhasil, apa yang kami sesali.</p>
+        </a>
+    </li>
+
+    <li class="art reveal" data-search="laravel query builder n+1 security performa">
+        <a href="#">
+            <div class="art-meta">
+                <time>20 Des 2024</time>
+                <span>Engineering</span>
+                <span>4 menit</span>
+            </div>
+            <h2>N+1 query di Laravel: bug performa yang juga masalah keamanan</h2>
+            <p>Bukan hanya bikin lambat — N+1 query bisa membuka celah untuk mempercepat enumerasi data.</p>
+        </a>
+    </li>
+
+    <li class="art reveal" data-search="iso 27001 audit sertifikasi praktis auditor">
+        <a href="#">
+            <div class="art-meta">
+                <time>05 Des 2024</time>
+                <span>Compliance</span>
+                <span>7 menit</span>
+            </div>
+            <h2>ISO 27001 tanpa drama: yang benar-benar diperiksa auditor</h2>
+            <p>Setelah mendampingi 30+ audit, kami sadar kebanyakan persiapan klien salah sasaran.</p>
+        </a>
+    </li>
+
+</ul>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <span class="brand">KALYX<span class="dot">.</span></span>
+            <p class="mono">Database security firm<br>Yogyakarta, Indonesia</p>
+        </div>
+        <div class="footer-cols">
+            <div>
+                <span class="mono footer-label">Services</span>
+                <a href="services.html">Audit</a>
+                <a href="services.html">Monitoring</a>
+                <a href="services.html">Compliance</a>
+            </div>
+            <div>
+                <span class="mono footer-label">Company</span>
+                <a href="about.html">About</a>
+                <a href="team.html">Team</a>
+                <a href="insights.html">Insights</a>
+            </div>
+            <div>
+                <span class="mono footer-label">Contact</span>
+                <a href="mailto:hello@kalyx.security">hello@kalyx.security</a>
+                <a href="tel:+62274123456">+62 274 123 456</a>
+                <a href="contact.html">Emergency line →</a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span class="mono">© 2025 Kalyx Security · PT Kalyx Digital Amanah</span>
+        <span class="mono">v2.4 · <span id="footerClock">—</span></span>
+    </div>
+</footer>
+
+<div class="cmdk" id="cmdk" aria-hidden="true">
+    <div class="cmdk-backdrop" data-close></div>
+    <div class="cmdk-panel">
+        <div class="cmdk-input-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+            <input id="cmdkInput" type="text" placeholder="Cari halaman, layanan, orang…" autocomplete="off">
+            <kbd>ESC</kbd>
+        </div>
+        <ul class="cmdk-list" id="cmdkList">
+            <li data-href="index.html" data-label="Home Beranda"><span class="cmdk-mono">◆</span> Home <em>Beranda</em></li>
+            <li data-href="services.html" data-label="Services Layanan Audit"><span class="cmdk-mono">01</span> Services <em>Audit · Monitoring · Compliance</em></li>
+            <li data-href="team.html" data-label="Team Tim Orang Karyawan"><span class="cmdk-mono">02</span> Team <em>8 anggota</em></li>
+            <li data-href="insights.html" data-label="Insights Tulisan Artikel"><span class="cmdk-mono">03</span> Insights <em>Catatan teknis</em></li>
+            <li data-href="about.html" data-label="About Tentang Perusahaan"><span class="cmdk-mono">04</span> About <em>Sejarah & prinsip</em></li>
+            <li data-href="contact.html" data-label="Contact Kontak Hubungi Email"><span class="cmdk-mono">05</span> Contact <em>Request audit</em></li>
+            <li data-href="team.html" data-label="Raditya Rizqi Founder"><span class="cmdk-mono">RR</span> Raditya Rizqi <em>Founder</em></li>
+            <li data-href="contact.html" data-label="Emergency insiden line telepon"><span class="cmdk-mono">!</span> Emergency line <em>Insiden aktif</em></li>
+        </ul>
+        <div class="cmdk-footer">
+            <span><kbd>↑↓</kbd> navigasi</span>
+            <span><kbd>↵</kbd> buka</span>
+            <span><kbd>ESC</kbd> tutup</span>
+        </div>
+    </div>
+</div>
+
+<button class="audio-btn" id="musicControl" aria-label="Musik latar">
+    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+</button>
+<audio id="backsound" loop preload="none">
+    <source src="assets/backsound.mp3" type="audio/mpeg">
+</audio>
+
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
